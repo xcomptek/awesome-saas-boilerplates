@@ -196,6 +196,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - Helpful Mods Foundation Kit - https://helpfulmods.com/foundation/
 - Onelo - https://onelo.tools/
 - SaaScaffold - https://saascaffold.com/
+- Sextant - https://github.com/AllureCurtain/sextant [![Stars](https://img.shields.io/github/stars/AllureCurtain/sextant.svg)](https://github.com/AllureCurtain/sextant)
 - ShipKit.sh - https://shipkit.sh/
 - TurboStarter - https://turbostarter.dev/
 
