@@ -240,6 +240,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - burntop - https://burntop.dev/
 - FastAPI Supabase Starter - https://starter.budeglobal.in/
 - FastSaaS - https://www.fast-saas.com/
+- getpylaunch - https://getpylaunch.com
 - The Unsexy Stack - https://theunsexystack.com/
 
 ## Django
