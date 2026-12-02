@@ -45,6 +45,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - Builderkit.ai - https://www.builderkit.ai/
 - DirectoryKit - https://www.directorykit.xyz/
 - Divjoy - https://divjoy.com/
+- EdgePay - https://github.com/buiphucminhtam/edgepay-cloudflare-paypal [![Stars](https://img.shields.io/github/stars/buiphucminhtam/edgepay-cloudflare-paypal.svg)](https://github.com/buiphucminhtam/edgepay-cloudflare-paypal)
 - Enterprise-ready SaaS Starter Kit - https://github.com/boxyhq/saas-starter-kit [![Stars](https://img.shields.io/github/stars/boxyhq/saas-starter-kit.svg)](https://github.com/boxyhq/saas-starter-kit)
 - FastestEngineer - https://fastest.engineer/
 - Graphile Starter - https://github.com/graphile/starter [![Stars](https://img.shields.io/github/stars/graphile/starter.svg)](https://github.com/graphile/starter)
