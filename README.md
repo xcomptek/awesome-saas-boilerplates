@@ -94,6 +94,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 ## SvelteKit
 
 - AgenticSaaS - https://agenticsaas.flawlesslyhuman.com/
+- BloomingChat - https://github.com/heyblooming1700/svelte-supabase-ai-chat-starter
 - CMSaasStarter - https://github.com/CriticalMoments/CMSaasStarter [![Stars](https://img.shields.io/github/stars/CriticalMoments/CMSaasStarter.svg)](https://github.com/CriticalMoments/CMSaasStarter)
 - FastestEngineer - https://fastest.engineer/
 - SaaS Starter / CMSaasStarter - https://saasstarter.work/
