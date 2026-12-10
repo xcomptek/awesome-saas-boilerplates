@@ -56,6 +56,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - makerkit - https://makerkit.dev/
 - marblism - https://www.marblism.com/
 - Modern MERN - https://modernmern.com/
+- Neon Forge TypeScript Kits - https://oppo2357.github.io/neon-forge-arcade/store.html?ref=awesome-saas-boilerplates
 - Nextacular - https://nextacular.co/
 - Next.js Boilerplate SaaS - https://nextjs-boilerplate.com/pro-saas-starter-kit
 - Next.js SaaS Boilerplate - https://github.com/habibjutt/nextjs_boilerplate [![Stars](https://img.shields.io/github/stars/habibjutt/nextjs_boilerplate.svg)](https://github.com/habibjutt/nextjs_boilerplate)
