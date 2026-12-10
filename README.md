@@ -135,6 +135,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - MailKite SaaS Starter - https://github.com/mailkite/saas-startup [![Stars](https://img.shields.io/github/stars/mailkite/saas-startup.svg)](https://github.com/mailkite/saas-startup)
 - Mkdirs - https://mkdirs.com/
 - MkSaaS - https://mksaas.com/
+- Multi-Tenant Messaging Starter - https://github.com/sentdm-examples/multi-tenant-messaging-starter [![Stars](https://img.shields.io/github/stars/sentdm-examples/multi-tenant-messaging-starter.svg)](https://github.com/sentdm-examples/multi-tenant-messaging-starter)
 - Nebutra Sailor - https://github.com/Nebutra/Nebutra-Sailor [![Stars](https://img.shields.io/github/stars/Nebutra/Nebutra-Sailor.svg)](https://github.com/Nebutra/Nebutra-Sailor)
 - Next 14 FullStack - https://thesaasfactory.dev/
 - next-vibe - https://github.com/techfreaque/next-vibe [![Stars](https://img.shields.io/github/stars/techfreaque/next-vibe.svg)](https://github.com/techfreaque/next-vibe)
