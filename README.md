@@ -246,6 +246,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - FastAPI Supabase Starter - https://starter.budeglobal.in/
 - FastSaaS - https://www.fast-saas.com/
 - getpylaunch - https://getpylaunch.com
+- ShipyKit - https://shipykit.com/
 - The Unsexy Stack - https://theunsexystack.com/
 
 ## Django
