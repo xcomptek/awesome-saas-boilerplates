@@ -45,6 +45,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - Builderkit.ai - https://www.builderkit.ai/
 - DirectoryKit - https://www.directorykit.xyz/
 - Divjoy - https://divjoy.com/
+- EdgePay - https://github.com/buiphucminhtam/edgepay-cloudflare-paypal [![Stars](https://img.shields.io/github/stars/buiphucminhtam/edgepay-cloudflare-paypal.svg)](https://github.com/buiphucminhtam/edgepay-cloudflare-paypal)
 - Enterprise-ready SaaS Starter Kit - https://github.com/boxyhq/saas-starter-kit [![Stars](https://img.shields.io/github/stars/boxyhq/saas-starter-kit.svg)](https://github.com/boxyhq/saas-starter-kit)
 - FastestEngineer - https://fastest.engineer/
 - Graphile Starter - https://github.com/graphile/starter [![Stars](https://img.shields.io/github/stars/graphile/starter.svg)](https://github.com/graphile/starter)
@@ -55,6 +56,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - makerkit - https://makerkit.dev/
 - marblism - https://www.marblism.com/
 - Modern MERN - https://modernmern.com/
+- Neon Forge TypeScript Kits - https://oppo2357.github.io/neon-forge-arcade/store.html?ref=awesome-saas-boilerplates
 - Nextacular - https://nextacular.co/
 - Next.js Boilerplate SaaS - https://nextjs-boilerplate.com/pro-saas-starter-kit
 - Next.js SaaS Boilerplate - https://github.com/habibjutt/nextjs_boilerplate [![Stars](https://img.shields.io/github/stars/habibjutt/nextjs_boilerplate.svg)](https://github.com/habibjutt/nextjs_boilerplate)
@@ -94,6 +96,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 ## SvelteKit
 
 - AgenticSaaS - https://agenticsaas.flawlesslyhuman.com/
+- BloomingChat - https://github.com/heyblooming1700/svelte-supabase-ai-chat-starter
 - CMSaasStarter - https://github.com/CriticalMoments/CMSaasStarter [![Stars](https://img.shields.io/github/stars/CriticalMoments/CMSaasStarter.svg)](https://github.com/CriticalMoments/CMSaasStarter)
 - FastestEngineer - https://fastest.engineer/
 - SaaS Starter / CMSaasStarter - https://saasstarter.work/
@@ -132,6 +135,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - MailKite SaaS Starter - https://github.com/mailkite/saas-startup [![Stars](https://img.shields.io/github/stars/mailkite/saas-startup.svg)](https://github.com/mailkite/saas-startup)
 - Mkdirs - https://mkdirs.com/
 - MkSaaS - https://mksaas.com/
+- Multi-Tenant Messaging Starter - https://github.com/sentdm-examples/multi-tenant-messaging-starter [![Stars](https://img.shields.io/github/stars/sentdm-examples/multi-tenant-messaging-starter.svg)](https://github.com/sentdm-examples/multi-tenant-messaging-starter)
 - Nebutra Sailor - https://github.com/Nebutra/Nebutra-Sailor [![Stars](https://img.shields.io/github/stars/Nebutra/Nebutra-Sailor.svg)](https://github.com/Nebutra/Nebutra-Sailor)
 - Next 14 FullStack - https://thesaasfactory.dev/
 - next-vibe - https://github.com/techfreaque/next-vibe [![Stars](https://img.shields.io/github/stars/techfreaque/next-vibe.svg)](https://github.com/techfreaque/next-vibe)
@@ -196,6 +200,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - Helpful Mods Foundation Kit - https://helpfulmods.com/foundation/
 - Onelo - https://onelo.tools/
 - SaaScaffold - https://saascaffold.com/
+- Sextant - https://github.com/AllureCurtain/sextant [![Stars](https://img.shields.io/github/stars/AllureCurtain/sextant.svg)](https://github.com/AllureCurtain/sextant)
 - ShipKit.sh - https://shipkit.sh/
 - TurboStarter - https://turbostarter.dev/
 
@@ -240,6 +245,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - burntop - https://burntop.dev/
 - FastAPI Supabase Starter - https://starter.budeglobal.in/
 - FastSaaS - https://www.fast-saas.com/
+- getpylaunch - https://getpylaunch.com
 - ShipyKit - https://shipykit.com/
 - The Unsexy Stack - https://theunsexystack.com/
 
