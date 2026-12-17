@@ -194,6 +194,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 
 ## Other
 
+- a7S Builder - https://github.com/A7s-AI/a7s-builder [![Stars](https://img.shields.io/github/stars/A7s-AI/a7s-builder.svg)](https://github.com/A7s-AI/a7s-builder)
 - ContinueWith - https://continuewith.ai/
 - Electron AppStack - https://electron-appstack.com/
 - Forkit - https://forkit.irshath.com/
