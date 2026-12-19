@@ -325,6 +325,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 
 - BoilerPro - https://boilerpro.co/
 - Extro - https://github.com/turbostarter/extro [![Stars](https://img.shields.io/github/stars/turbostarter/extro.svg)](https://github.com/turbostarter/extro)
+- ExtShip - https://github.com/swarajt2/extship [![Stars](https://img.shields.io/github/stars/swarajt2/extship.svg)](https://github.com/swarajt2/extship)
 - Flutter - https://www.flutterboilerplate.com/
 - Keyturn Kit - https://github.com/keyturnkit/keyturn-kit [![Stars](https://img.shields.io/github/stars/keyturnkit/keyturn-kit.svg)](https://github.com/keyturnkit/keyturn-kit)
 - Swift Maker - https://swiftmaker.dev/
