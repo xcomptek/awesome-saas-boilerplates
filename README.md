@@ -201,6 +201,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - GeoInfomatic - https://geoinfomatic.pythonanywhere.com/
 - Helpful Mods Foundation Kit - https://helpfulmods.com/foundation/
 - Onelo - https://onelo.tools/
+- PayOnceKit - https://kit.xiaomidi.fun/
 - SaaScaffold - https://saascaffold.com/
 - SaaSy Land - https://saasyland.com/
 - Sextant - https://github.com/AllureCurtain/sextant [![Stars](https://img.shields.io/github/stars/AllureCurtain/sextant.svg)](https://github.com/AllureCurtain/sextant)
