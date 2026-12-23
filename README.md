@@ -137,6 +137,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - Mkdirs - https://mkdirs.com/
 - MkSaaS - https://mksaas.com/
 - Multi-Tenant Messaging Starter - https://github.com/sentdm-examples/multi-tenant-messaging-starter [![Stars](https://img.shields.io/github/stars/sentdm-examples/multi-tenant-messaging-starter.svg)](https://github.com/sentdm-examples/multi-tenant-messaging-starter)
+- Multi-tenant Voice Starter - https://github.com/sentdm-examples/multi-tenant-voice-starter [![Stars](https://img.shields.io/github/stars/sentdm-examples/multi-tenant-voice-starter.svg)](https://github.com/sentdm-examples/multi-tenant-voice-starter)
 - Nebutra Sailor - https://github.com/Nebutra/Nebutra-Sailor [![Stars](https://img.shields.io/github/stars/Nebutra/Nebutra-Sailor.svg)](https://github.com/Nebutra/Nebutra-Sailor)
 - Next 14 FullStack - https://thesaasfactory.dev/
 - next-vibe - https://github.com/techfreaque/next-vibe [![Stars](https://img.shields.io/github/stars/techfreaque/next-vibe.svg)](https://github.com/techfreaque/next-vibe)
