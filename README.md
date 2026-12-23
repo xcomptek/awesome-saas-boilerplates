@@ -324,6 +324,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 # Rare frameworks
 
 - BoilerPro - https://boilerpro.co/
+- ExtensionStart - https://github.com/extensionstart/starter [![Stars](https://img.shields.io/github/stars/extensionstart/starter.svg)](https://github.com/extensionstart/starter)
 - Extro - https://github.com/turbostarter/extro [![Stars](https://img.shields.io/github/stars/turbostarter/extro.svg)](https://github.com/turbostarter/extro)
 - Flutter - https://www.flutterboilerplate.com/
 - Keyturn Kit - https://github.com/keyturnkit/keyturn-kit [![Stars](https://img.shields.io/github/stars/keyturnkit/keyturn-kit.svg)](https://github.com/keyturnkit/keyturn-kit)
