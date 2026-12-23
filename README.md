@@ -277,6 +277,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 
 - GeniePy - https://geniepy.com/
 - PySaaS - https://pysaas.io/
+- ShipVoice Pro - https://shipvoice.dev/
 
 # Other
 
