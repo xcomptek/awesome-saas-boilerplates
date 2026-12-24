@@ -205,6 +205,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - SaaSy Land - https://saasyland.com/
 - Sextant - https://github.com/AllureCurtain/sextant [![Stars](https://img.shields.io/github/stars/AllureCurtain/sextant.svg)](https://github.com/AllureCurtain/sextant)
 - ShipKit.sh - https://shipkit.sh/
+- TanStack Start SaaS Kit - https://github.com/debanhq/tanstack-start-saas-kit [![Stars](https://img.shields.io/github/stars/debanhq/tanstack-start-saas-kit.svg)](https://github.com/debanhq/tanstack-start-saas-kit)
 - TurboStarter - https://turbostarter.dev/
 
 # PHP
