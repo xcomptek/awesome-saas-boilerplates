@@ -129,6 +129,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - Frontend Accelerator - https://FrontendAccelerator.com/
 - Gemini AI Suite - https://skappax.github.io/gemini-ai-suite
 - Generator Forge - https://dbtaametrics83.gumroad.com/l/adxarv
+- GliaKit - https://www.gliakit.com/kit
 - Indie Kit - https://indiekit.pro/
 - Kostra - https://kostra.io/
 - LaunchFa.st - https://launchfa.st/
