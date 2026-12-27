@@ -126,6 +126,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - DevFlow - https://github.com/Abderrahim-Allaoui/devflow [![Stars](https://img.shields.io/github/stars/Abderrahim-Allaoui/devflow.svg)](https://github.com/Abderrahim-Allaoui/devflow)
 - Dirstarter - https://dirstarter.com/
 - Forgekit - https://github.com/fabwaseem/forgekit [![Stars](https://img.shields.io/github/stars/fabwaseem/forgekit.svg)](https://github.com/fabwaseem/forgekit)
+- Founden - https://founden.ai/
 - Frontend Accelerator - https://FrontendAccelerator.com/
 - Gemini AI Suite - https://skappax.github.io/gemini-ai-suite
 - Generator Forge - https://dbtaametrics83.gumroad.com/l/adxarv
