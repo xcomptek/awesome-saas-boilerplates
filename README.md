@@ -81,6 +81,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - SaaStr - https://github.com/aloysius-tim/saas-react-starter-kit-boilerplate [![Stars](https://img.shields.io/github/stars/aloysius-tim/saas-react-starter-kit-boilerplate.svg)](https://github.com/aloysius-tim/saas-react-starter-kit-boilerplate)
 - Saas UI Pro - https://saas-ui.dev/
 - Scale Safe - https://scalesafe.app/
+- Seed - https://github.com/spy4x/seed [![Stars](https://img.shields.io/github/stars/spy4x/seed.svg)](https://github.com/spy4x/seed)
 - Sequelize - https://github.com/umar0645/nodejs-sequelize-auth-boilerplate-with-swagger [![Stars](https://img.shields.io/github/stars/umar0645/nodejs-sequelize-auth-boilerplate-with-swagger.svg)](https://github.com/umar0645/nodejs-sequelize-auth-boilerplate-with-swagger)
 - shadcn/pro - https://shadcnpro.com/
 - Stacknaut - https://stacknaut.com/
