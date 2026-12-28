@@ -118,6 +118,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - All-In-One - https://allinonedev.com/
 - ApisKit - https://kit.apisdom.com/
 - Appliful - https://appliful.com/
+- BD AI - https://github.com/Mine-FNL/clinchflow-launchpad
 - Bedrock - https://bedrock.mxstbr.com/
 - BoilerPro - https://boilerpro.co/
 - Bones - https://bones.sh/
