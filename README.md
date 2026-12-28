@@ -289,6 +289,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 ## Go
 
 - Autostrada - https://autostrada.dev/
+- go-zero-admin - https://github.com/yh-zero/go-zero-admin [![Stars](https://img.shields.io/github/stars/yh-zero/go-zero-admin.svg)](https://github.com/yh-zero/go-zero-admin)
 - GoShip - https://goship.run/
 - LastSaaS - https://github.com/jonradoff/lastsaas [![Stars](https://img.shields.io/github/stars/jonradoff/lastsaas.svg)](https://github.com/jonradoff/lastsaas)
 - SaaS Startup Kit - https://saasstartupkit.com/
