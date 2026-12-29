@@ -93,6 +93,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - TurboStarter - https://turbostarter.dev/
 - ULTIMATE BACKEND - https://github.com/juicycleff/ultimate-backend [![Stars](https://img.shields.io/github/stars/juicycleff/ultimate-backend.svg)](https://github.com/juicycleff/ultimate-backend)
 - WEBAPPBOOST - https://webappboost.com/
+- WorkerAI Kit - https://github.com/workerai-kit/workerai-starter [![Stars](https://img.shields.io/github/stars/workerai-kit/workerai-starter.svg)](https://github.com/workerai-kit/workerai-starter)
 
 ## SvelteKit
 
