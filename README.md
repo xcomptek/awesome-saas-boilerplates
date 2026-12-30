@@ -158,6 +158,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - Rocketlaunch - https://www.rocket-launch.dev/
 - SaaS AI - https://saasai.dev/
 - SaaSLaunch - https://saaslaunch.dev/
+- SaaSLaunchpad - https://excelorithm.com/saaslaunchpad-product/
 - SaasRock - https://saasrock.com/
 - SaaS Starter - https://saas-starter.com/
 - SaaS Starter Lite - https://github.com/THE-KIPDEV/saas-starter-lite [![Stars](https://img.shields.io/github/stars/THE-KIPDEV/saas-starter-lite.svg)](https://github.com/THE-KIPDEV/saas-starter-lite)
