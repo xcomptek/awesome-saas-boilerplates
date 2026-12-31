@@ -20,6 +20,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 
 - KAppMaker - https://kappmaker.com/
 - KMPShip - https://kmpship.app/
+- [AI Chat Exporter](https://neocortexai.in/ai-chat-exporter) - Privacy-first Chrome extension to export ChatGPT, Claude, Gemini, and DeepSeek conversations to PDF, Markdown, and JSON.
 
 ## Java
 
