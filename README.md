@@ -34,7 +34,6 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 
 - Launchnow - https://www.launchnow.pro/
 - SaaS Starter - https://github.com/sayahweb2-png/saas-starter-lite [![Stars](https://img.shields.io/github/stars/sayahweb2-png/saas-starter-lite.svg)](https://github.com/sayahweb2-png/saas-starter-lite)
-- SaaS Starter by Cloudrix - https://github.com/sayahweb2-png/saas-starter-lite [![Stars](https://img.shields.io/github/stars/sayahweb2-png/saas-starter-lite.svg)](https://github.com/sayahweb2-png/saas-starter-lite)
 - Zelo - https://github.com/JinPen-G/Zelo
 
 ## Node.js
@@ -225,7 +224,6 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - saas-boilerplate - https://github.com/miracuthbert/saas-boilerplate [![Stars](https://img.shields.io/github/stars/miracuthbert/saas-boilerplate.svg)](https://github.com/miracuthbert/saas-boilerplate)
 - SaasForgeKit Lite - https://github.com/SaasForgeKit/saasforgekit-lite [![Stars](https://img.shields.io/github/stars/SaasForgeKit/saasforgekit-lite.svg)](https://github.com/SaasForgeKit/saasforgekit-lite)
 - SaasForgeKit Pro - https://saasforgekit.com/
-- SaaS Starter Kit - https://saasstarterkit.app/
 - SaaSykit - https://saasykit.com/
 - Streamline - https://streamlinelaravel.com/
 - Tenancy - https://tenancyforlaravel.com/saas-boilerplate/
@@ -269,7 +267,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 ## Flask
 
 - Build a SAAS App with Flask - https://buildasaasappwithflask.com/
-- Enferno Frameowrk - https://enferno.io/
+- Enferno Framework - https://enferno.io/
 - Flask App Builder - https://github.com/dpgaspar/Flask-AppBuilder [![Stars](https://img.shields.io/github/stars/dpgaspar/Flask-AppBuilder.svg)](https://github.com/dpgaspar/Flask-AppBuilder)
 - Ignite - https://github.com/sumukh/ignite [![Stars](https://img.shields.io/github/stars/sumukh/ignite.svg)](https://github.com/sumukh/ignite)
 
