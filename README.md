@@ -125,6 +125,7 @@ _Did I miss something? Do you have a boilerplate to share? -> create a PR ([How 
 - Claude AI SaaS Starter - https://github.com/moukie76/claude-saas-starter [![Stars](https://img.shields.io/github/stars/moukie76/claude-saas-starter.svg)](https://github.com/moukie76/claude-saas-starter)
 - DevFlow - https://github.com/Abderrahim-Allaoui/devflow [![Stars](https://img.shields.io/github/stars/Abderrahim-Allaoui/devflow.svg)](https://github.com/Abderrahim-Allaoui/devflow)
 - Dirstarter - https://dirstarter.com/
+- Document Collection Starter - https://tarnlode.com/document-collection-starter/
 - Forgekit - https://github.com/fabwaseem/forgekit [![Stars](https://img.shields.io/github/stars/fabwaseem/forgekit.svg)](https://github.com/fabwaseem/forgekit)
 - Frontend Accelerator - https://FrontendAccelerator.com/
 - Gemini AI Suite - https://skappax.github.io/gemini-ai-suite
